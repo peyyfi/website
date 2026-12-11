@@ -7,9 +7,9 @@ if (!["http:", "https:"].includes(siteUrl.protocol)) {
 export const site = {
   name: "Peyyfi",
   url: `${siteUrl.origin}/`,
-  title: "Peyyfi | Stablecoin Wallet & Virtual Cards Waitlist",
+  title: "Peyyfi | Wallet & Virtual Cards Waitlist",
   description:
-    "Join the Peyyfi waitlist for early access to a USDC and USDT wallet. Manage stablecoins, send money and spend with virtual cards in one app.",
+    "Join the Peyyfi waitlist for early access to a wallet where you can check your balance, send money and spend with virtual cards.",
   logo: "/peyyfi-icon.png",
 };
 

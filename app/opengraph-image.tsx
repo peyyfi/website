@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { site } from "../lib/site";
 
-export const alt = "Peyyfi — your everyday USDC and USDT wallet. Join the waitlist for early access.";
+export const alt = "Peyyfi — your everyday wallet. Join the waitlist for early access.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -28,9 +28,9 @@ export default async function OpenGraphImage() {
         <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
           <div style={{ display: "flex", flexDirection: "column", fontSize: 80, fontWeight: 600, lineHeight: 1.05, letterSpacing: -5 }}>
             <span>Your everyday</span>
-            <span>stablecoin wallet.</span>
+            <span>wallet.</span>
           </div>
-          <span style={{ fontSize: 28, color: "#50545b" }}>USDC &amp; USDT. Easy transfers. Virtual cards.</span>
+          <span style={{ fontSize: 28, color: "#50545b" }}>Easy transfers. Virtual cards.</span>
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", paddingTop: 24, borderTop: "1px solid #c9cdd3", fontSize: 23 }}>
           <span style={{ color: "#b33400" }}>Join the waitlist</span>
